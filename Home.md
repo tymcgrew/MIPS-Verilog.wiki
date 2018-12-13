@@ -6,7 +6,7 @@ At their most basic level, computer processors work by running sets of instructi
 
 These instructions can't be different for every processor, which is why there needs to be some standardization in the form of instruction set architectures- An ISA is an abstract model of a computer which allows for different implementations of itself, but which maintains compatibility across these different implementations. For our processor, we used the MIPS ISA, which is a RISC type ISA, meaning the instructions set is small and relatively simple, and as opposed to the CISC type of ISA. 
 
-The full MIPS instruction set can be found [here](http://www.mrc.uidaho.edu/mrc/people/jff/digital/MIPSir.html). For our processor, we implemented a subset of these instructions, focusing on signed-integer operations and the more commonly used instructions. The set of instructions that we used and their details can be found on the "Instructions" page.
+The full MIPS instruction set can be found [here](http://www.mrc.uidaho.edu/mrc/people/jff/digital/MIPSir.html). For our processor, we implemented a subset of these instructions, focusing on signed-integer operations and the more commonly used instructions. The set of instructions that we used and their details can be found on the "Instruction Set" page.
 
 To make the processor do stuff, you have to write programs and put those programs on the memory. These programs need to be in machine code (binary!), so instead of writing in binary, we wrote our programs in MIPS Assembly Language on the [MARS IDE](http://courses.missouristate.edu/KenVollmar/mars/) which features an Assembly to Machine code compiler.
 
