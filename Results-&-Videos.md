@@ -20,3 +20,9 @@ This project has proven to be an intellectually challenging, but rewarding exper
 
 **power Program**
 [![power Program](https://github.com/tymcgrew/MIPS-Verilog/blob/master/Processor-MIPS-32bit/misc/power.jpg)](https://youtu.be/Z9vtOYG9uWM)
+
+&nbsp;
+
+**Pictues/Diagrams**
+![Hardware Diagram](https://github.com/tymcgrew/MIPS-Verilog/blob/master/Processor-MIPS-32bit/32BitMIPS.png)
+![Control State Machine](https://github.com/tymcgrew/MIPS-Verilog/blob/master/Processor-MIPS-32bit/Control%20FSM.png)
