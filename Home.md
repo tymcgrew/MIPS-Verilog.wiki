@@ -16,5 +16,5 @@ The hardware for our processor consists of multiple components, namely the Arith
 * The Memory in the MIPS ISA stores both the instructions (programs) and the data that is used in these programs.
 * The General Purpose Register is a 32 bit x 32 line register, used for the storage of temporary data and variables.
 * The Control Unit is the brain of the system, a finite-state machine which decodes instructions, sends the control signals needed for that instruction to be carried out, and updates the Program Counter.
-* The Instruction Register a special register which holds the current instruction which is to be carried out by the Control Unit.
+* The Instruction Register is a special register which holds the current instruction which is to be carried out by the Control Unit.
 * The Program Counter is another special register which holds the Memory address of the next instruction to be carried out by the Control Unit. 
