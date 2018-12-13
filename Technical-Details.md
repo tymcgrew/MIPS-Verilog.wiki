@@ -9,6 +9,12 @@ For an instruction to be executed by the processor, it must first be read out of
 
 &nbsp;
 
+**Finite State Machine for the Control Unit**
+![Control Unit FSM](https://github.com/tymcgrew/MIPS-Verilog/blob/master/Processor-MIPS-32bit/Control%20FSM.png)
+
+&nbsp;
+
+
 Our processor implements a significant portion of the MIPS ISA, however there are some key differences:
 * Memory is word/line addressable, instead of byte addressable
 * Memory size is 32 bits x 256 (2^8) lines, as opposed to the standard 32 bits x 1073741824 (2^32 /4) lines 
