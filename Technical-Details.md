@@ -5,7 +5,9 @@ For the processor to commence operations, the machine code program must be initi
 For an instruction to be executed by the processor, it must first be read out of the memory. The Program Counter (PC) designates the address within the memory that contains the desired word(32-bit line) to be read. Once an instruction has been properly fetched, the instruction is stored in the Instruction Register where it is decoded by the Control Unit. The control unit activates the appropriate signals and data pathways for that instruction to ensure that pertinent data is passed to the appropriate locations (E.g. From register to register, from memory to register, from register to memory, etc.) For instructions relating to arithmetic and bitwise operations, the control unit will pass relevant data from the register through the ALU and the result back to the register. Once an instruction has been executed, the control unit updates the program counter’s stored address in one of three way:
 1. Updating the PC to an encoded value (Jump)
 2. Updating the PC by adding an amount (Branch)
-3. Incrementing the PC by one (default)
+3. Incrementing the PC by one (Default)
+
+&nbsp;
 
 Our processor implements a significant portion of the MIPS ISA, however there are some key differences:
 * Memory is word/line addressable, instead of byte addressable
