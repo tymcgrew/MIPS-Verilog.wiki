@@ -8,6 +8,8 @@ Here is an overview of all the instructions implemented on our processor. All in
 
 **Arithmetic and Logical Instructions**
 
+*Note that unsigned refers to the specification of not throwing overflow errors. All integers are assumed to be signed in this processor
+
 Instruction| Description| Operation | Encoding
 --- | --- | --- | ---
 ADDU - Add unsigned | Adds two registers and stores the result in a register | $d = $s + $t; advance_pc (4); | 0000 00ss ssst tttt dddd d000 0010 0001
