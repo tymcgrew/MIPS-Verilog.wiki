@@ -19,7 +19,7 @@ Writing this FSM in Verilog was made much quicker by using the [Verilog FSM tool
 
 Our processor implements a significant portion of the MIPS ISA, however there are some key differences:
 * Memory is word/line addressable, instead of byte addressable
-* Memory size is 32 bits x 256 (2^8) lines, as opposed to the standard 32 bits x 1073741824 (2^32 /4) lines 
-* Floating point values, Strings, and characters are not supported
-* There is no pipe-lining, all instructions are executed sequentially with no optimization
-* Shifting is not supported, and the special registers hi and lo are not implemented
+* Memory size is 32 bits x 256 (2^8) lines, as opposed to the standard 32 bits x 1,073,741,824 (2^32 /4) lines 
+* Floating point values, strings, and characters are not supported
+* There is no pipe-lining- all instructions are executed sequentially with no optimization
+* Shifting is not supported and the special registers hi and lo are not implemented
