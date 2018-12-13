@@ -5,3 +5,11 @@ This project has proven to be an intellectually challenging, but rewarding exper
 **Time-lapse of Primes Program**
 
 [![Primes Time-Lapse](https://github.com/tymcgrew/MIPS-Verilog/blob/master/Processor-MIPS-32bit/misc/primestimelapse.jpg)](https://www.youtube.com/watch?v=xNSpkJBXFmo)
+
+**add2 Program**
+[![add2 Program](https://github.com/tymcgrew/MIPS-Verilog/blob/master/Processor-MIPS-32bit/misc/primestimelapse.jpg)](https://www.youtube.com/watch?v=xNSpkJBXFmo)
+
+**mult Program**
+
+
+**power Program
