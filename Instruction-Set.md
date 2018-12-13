@@ -39,7 +39,7 @@ BEQ - Branch on equal | Branches if the two registers are equal | if $s == $t ad
 BNE - Branch on not equal | Branches if the two registers are not equal | if $s != $t advance_pc (offset << 2)); else advance_pc (4); | 0001 01ss ssst tttt iiii iiii iiii iiii
 J - Jump | Jumps to the calculated address | PC = nPC; nPC = (PC & 0xf0000000) \| (target << 2); | 0000 10ii iiii iiii iiii iiii iiii iiii
 JR - Jump register | Jump to the address contained in register $s | PC = nPC; nPC = $s; | 0000 00ss sss0 0000 0000 0000 0000 1000
-JAL - Jump and link | Jumps to the calculated address and stores the return address in $31 | $31 = PC + 8 (or nPC + 4); PC = nPC; nPC = (PC & 0xf0000000) \| (target << 2);
+JAL - Jump and link | Jumps to the calculated address and stores the return address in $31 | $31 = PC + 8 (or nPC + 4); PC = nPC; nPC = (PC & 0xf0000000) \| (target << 2); | 0000 11ii iiii iiii iiii iiii iiii iiii
 BLTZ - Branch on less than zero | Branches if the register is less than zero | if $s < 0 advance_pc (offset << 2)); else advance_pc (4); | 0000 01ss sss0 0000 iiii iiii iiii iiii
 SLT - Set on less than (signed) | If $s is less than $t, $d is set to one. It gets zero otherwise. | if $s < $t $d = 1; advance_pc (4); else $d = 0; advance_pc (4); | 0000 00ss ssst tttt dddd d000 0010 1010
 
