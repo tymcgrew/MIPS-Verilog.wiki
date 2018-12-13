@@ -45,7 +45,7 @@ SLT - Set on less than (signed) | If $s is less than $t, $d is set to one. It ge
 
 &nbsp;
 
-The MIPS instruction set contains a special instruction called syscall, which reads arguments from the register and carries out functions. These functions are unique in that they vary depending on the system's peripherals. For example displaying an integer would vary depending on which piece of hardware you are using for the display. Syscall information comes from [this page.](http://courses.missouristate.edu/kenvollmar/mars/help/syscallhelp.html)
+The MIPS instruction set contains a special instruction called syscall, which reads arguments from the register and carries out functions. These functions are unique in that they vary depending on the system's peripherals. For example, displaying an integer would vary depending on which piece of hardware you are using for the display. Syscall information comes from [this page.](http://courses.missouristate.edu/kenvollmar/mars/help/syscallhelp.html)
 
 **System Call Instructions**
 
