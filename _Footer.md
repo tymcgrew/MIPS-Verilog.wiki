@@ -1,1 +1,0 @@
-The reference we used for instructions can be found [here](http://www.mrc.uidaho.edu/mrc/people/jff/digital/MIPSir.html).
