@@ -10,7 +10,7 @@ The full MIPS instruction set can be found [here](http://www.mrc.uidaho.edu/mrc/
 
 To make the processor do stuff, you have to write programs and put those programs on the memory. These programs need to be in machine code (binary!), so instead of writing in binary, we wrote our programs in MIPS Assembly Language on the [MARS IDE](http://courses.missouristate.edu/KenVollmar/mars/) which features an Assembly to Machine code compiler.
 
-The hardware for our processor consists of multiple components, namely the Arithmetic Logic Unit (ALU), the Memory, the General-Purpose Register, the Control Unit, the Instruction Register, and the Program Counter (also a register). Here is the full hardware design with the data and control paths shown. 
+The hardware for our processor consists of multiple components, namely the Arithmetic Logic Unit (ALU), the Memory, the General-Purpose Register, the Control Unit, the Instruction Register, and the Program Counter (also a register). Here is the full hardware design with the data and control paths shown:
 ![Hardware Diagram](https://github.com/tymcgrew/MIPS-Verilog/blob/master/Processor-MIPS-32bit/32BitMIPS.png)
 * The ALU, as its name suggests, carries out arithmetic operations, logical instructions (OR, AND, NOT), and comparisons.
 * The Memory in the MIPS ISA stores both the instructions (programs) and the data that is used in these programs.
