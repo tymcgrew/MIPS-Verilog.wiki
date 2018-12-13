@@ -1,4 +1,4 @@
-We approached the implementation of the processor by first analyzing the MIPS ISA and familiarizing ourselves with the model, datapaths, and instruction set. Once we had a solid grasp on these ideas, we began the design process by progressively developing each component of the processor, excluding the Control Unit:
+We approached the implementation of the processor by first analyzing the MIPS ISA and familiarizing ourselves with the model, datapaths, and instruction set. The main resource for this was [this YouTube channel](https://www.youtube.com/channel/UC0j4jTCkhMLmGwriVbbBtSw). Once we had a solid grasp on these ideas, we began the design process by progressively developing each component of the processor, excluding the Control Unit:
 * ALU
 * Memory
 * General-Purpose Register
