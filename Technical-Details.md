@@ -1,4 +1,4 @@
-Our processor is a 32-bit MIPS RISC system, implemented on an Altera Cyclone IV FPGA. All instrutions and data are 4 bytes (1 word). The processor follows the typical 4-stage cycle of fetch, decode, execute, and writeback. Once a machine-code program is initialized into memory and the reset switch is flipped, the processor will run the program. For some programs, the user will input 16-bit signed integer arguments using switches and a button. The processor will always finish by displaying an output that is printed on eight 7-segment displays in signed base-ten format, allowing the display of any integer from -9,999,999 to 9,999,999.
+Our processor is a 32-bit MIPS RISC system, implemented on an Altera Cyclone IV FPGA and written in Verilog HDL using Quartus 16.1. All instrutions and data are 4 bytes (1 word). The processor follows the typical 4-stage cycle of fetch, decode, execute, and writeback. Once a machine-code program is initialized into memory and the reset switch is flipped, the processor will run the program. For some programs, the user will input 16-bit signed integer arguments using switches and a button. The processor will always finish by displaying an output that is printed on eight 7-segment displays in signed base-ten format, allowing the display of any integer from -9,999,999 to 9,999,999.
 
 For the processor to commence operations, the machine code program must be initialized into the on-chip Memory using a memory initialization file (.mif). This file contains the initial binary values for each line in the Memory. 
 
@@ -10,6 +10,8 @@ For an instruction to be executed by the processor, it must first be read out of
 &nbsp;
 
 **Finite State Machine for the Control Unit**
+
+Writing this FSM in Verilog was made much quicker by using the [Verilog FSM tool](https://github.com/tymcgrew/Quartus_Verilog_Builder_v2)
 ![Control Unit FSM](https://github.com/tymcgrew/MIPS-Verilog/blob/master/Processor-MIPS-32bit/Control%20FSM.png)
 
 &nbsp;
