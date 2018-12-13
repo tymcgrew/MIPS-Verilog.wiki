@@ -15,6 +15,3 @@ From there, we developed our processor iteratively by:
 3. Running the program on the processor and debugging if any problems arose
 
 Once we had a satisfactory final product, we modified the output to display the numbers on the eight 7-segment displays in signed base-ten (decimal) form to make it easy for humans to read and interpret. Then we combined all of our components into one project and all of our programs into one location and put that finished product here on this repository.
-
-[The final FSM for the Control Unit:](https://github.com/tymcgrew/MIPS-Verilog/blob/master/Processor-MIPS-32bit/Control%20FSM.png)
-![Control Unit FSM](https://github.com/tymcgrew/MIPS-Verilog/blob/master/Processor-MIPS-32bit/Control%20FSM.png)
