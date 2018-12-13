@@ -1,6 +1,5 @@
-Our project uses a subset of the MIPS instruction set, focused on integer operations and more commonly used instructions. All instructions in MIPS are 32-bits (a word) long and have specific binary encodings so the Control Unit knows what to do with them. Instructions come in The reference we used for instructions can be found [here](http://www.mrc.uidaho.edu/mrc/people/jff/digital/MIPSir.html). 
-
-
+Our project uses a subset of the MIPS instruction set, focused on integer operations and more commonly used instructions. All instructions in MIPS are 32-bits (a word) long and have specific binary encodings so the Control Unit knows what to do with them. Instructions come in three different forms, as seen here:
+![Instruction Types](https://github.com/tymcgrew/MIPS-Verilog/blob/master/Processor-MIPS-32bit/MIPSInstructionTypes.png)
 
 **Arithmetic and Logical Instructions**
 
